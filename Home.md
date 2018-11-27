@@ -1,1 +1,1 @@
-Welcome to the papi_wrapper wiki!
+This wiki tries to describe issues and caveats either about this wrapper and the PAPI API. 
