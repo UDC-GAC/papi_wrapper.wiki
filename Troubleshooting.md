@@ -1,0 +1,2 @@
+# PAPI_overflow errors
+A common error is trying to sample a derived PAPI event, which is not allowed by the API. PAPI_overflow error output may not be very verbose, so this issue may be hidden for some new users.
